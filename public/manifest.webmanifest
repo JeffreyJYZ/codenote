@@ -1,0 +1,6 @@
+{
+	"short_name": "codenote",
+	"name": "CodeNote - A Coding Notes App",
+	"start_url": ".",
+	"display": "standalone"
+}

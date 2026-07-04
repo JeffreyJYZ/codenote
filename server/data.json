@@ -1,0 +1,6 @@
+{
+  "signedIn?": "true",
+  "projects": "[{\"title\":\"CodeNote\",\"description\":\"This Website\",\"localLocation\":\"C:/disk-files/coding/React/codenote/\",\"createdTime\":\"01/12/2025, 20:56:24\",\"tags\":[\"coding\",\"react\",\"html/css/js\",\"typescript\"]},{\"title\":\"someProj\",\"description\":\"coding\",\"localLocation\":\"\",\"createdTime\":\"02/12/2025, 07:52:13\",\"tags\":[\"coding\",\"react\",\"js\"]}]",
+  "_fetchTest": "ok",
+  "user": "{\"username\":\"JeffreyJYZ\",\"name\":\"Jeffrey\",\"password\":\"Jeffrey1023\"}"
+}
